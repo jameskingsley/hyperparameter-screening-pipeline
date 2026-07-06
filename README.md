@@ -17,7 +17,7 @@ hyperparameter-screening-pipeline/
 │   ├── raw/
 │   │   └── retail_sales_dataset.csv
 │   └── processed/
-│       └── cleaned_retail_sales.parquet
+│       └── cleaned_retail_sales.csv
 ├── src/
 │   └── pipeline/
 │       ├── design_matrix.py     
