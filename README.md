@@ -2,8 +2,6 @@
 
 An end-to-end MLOps and statistical engineering pipeline that replaces computationally expensive brute-force search grids with a **Resolution IV Fractional Factorial $2^{6-2}$ Design of Experiments (DoE)**. This system screens 6 model hyperparameters down to 16 systematically balanced runs, using Analysis of Variance (ANOVA) to isolate and prioritize the true drivers of model performance. 
 
-The optimized pipeline outputs feed into a professional **Looker Studio BI Dashboard** to track model validation statistics alongside retail revenue key performance indicators (KPIs).
-
 ---
 
 ## Project Architecture
@@ -42,7 +40,6 @@ Data Orchestration: Pandas, NumPy, Scikit-Learn (KFold, RMSE)
 
 Storage Serialization: Apache Parquet (via pyarrow)
 
-Business Intelligence: Looker Studio (Data Visualization & KPI Dashboarding)
 
 Environment Setup
 
