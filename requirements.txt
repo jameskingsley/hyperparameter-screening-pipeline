@@ -1,0 +1,7 @@
+numpy
+pandas
+pyDoE2
+statsmodels
+lightgbm
+scikit-learn
+clearml
